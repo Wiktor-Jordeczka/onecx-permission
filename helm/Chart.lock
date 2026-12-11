@@ -13,6 +13,6 @@ dependencies:
   version: 1.14.0-rc.5
 - name: onecx-permission-operator
   repository: oci://ghcr.io/onecx/charts
-  version: 1.12.0-rc.12
-digest: sha256:b3821096d0fe8489f61e8c2cbdbaeca354dfbc1896d487bec614c719d37b9575
-generated: "2026-12-11T15:30:11.497665806Z"
+  version: 1.12.0-rc.13
+digest: sha256:072f60d38e84fd997cda04397b6389b65671b83e08cfd84ed3b5436985bd34a4
+generated: "2026-12-11T15:35:20.967907971Z"
