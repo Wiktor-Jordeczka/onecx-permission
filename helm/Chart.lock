@@ -7,12 +7,12 @@ dependencies:
   version: 1.14.0-rc.13
 - name: onecx-permission-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 1.14.0-rc.12
+  version: 1.14.0-rc.13
 - name: onecx-permission-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.14.0-rc.6
 - name: onecx-permission-operator
   repository: oci://ghcr.io/onecx/charts
   version: 1.12.0-rc.14
-digest: sha256:920e752d979357b70f70790250165e1cb43f85122cd4543a2b0af2e45be080b1
-generated: "2026-12-18T07:38:21.832328548Z"
+digest: sha256:a3324cb9ae84ffe567045243d24168f65702fe0289503c59e3ed3d9c5f505242
+generated: "2026-12-18T07:43:03.349172942Z"
